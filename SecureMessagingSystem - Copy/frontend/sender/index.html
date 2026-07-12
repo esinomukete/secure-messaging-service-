@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Messenger - Sender</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>SecureChat</span>
+                </div>
+                <div class="status-badge sender-badge">
+                    <i class="fas fa-paper-plane"></i>
+                    <span>Sender Mode</span>
+                </div>
+            </div>
+            
+            <div class="encryption-info">
+                <h4><i class="fas fa-lock"></i> Encryption Status</h4>
+                <div class="info-item">
+                    <span class="label">Algorithm:</span>
+                    <span class="value">AES-256-CBC</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Status:</span>
+                    <span class="value active">Active & Secure</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Backend:</span>
+                    <span class="value">Port 8081</span>
+                </div>
+            </div>
+
+            <div class="chat-list">
+                <div class="chat-item active">
+                    <div class="avatar">
+                        <i class="fas fa-user-secret"></i>
+                    </div>
+                    <div class="chat-info">
+                        <h4>Secure Receiver</h4>
+                        <p>End-to-end encrypted</p>
+                    </div>
+                    <div class="encrypted-badge">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Chat Area -->
+        <div class="chat-area">
+            <div class="chat-header">
+                <div class="receiver-info">
+                    <div class="avatar-large">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <div class="info">
+                        <h2>Secure Receiver</h2>
+                        <p><i class="fas fa-circle"></i> Online - Encrypted Channel</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button id="clearChatBtn" class="icon-btn" title="Clear Chat">
+                        <i class="fas fa-trash-alt"></i>
+                    </button>
+                    <button id="refreshStatusBtn" class="icon-btn" title="Connection Status">
+                        <i class="fas fa-sync-alt"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Messages Container -->
+            <div class="messages-container" id="messagesContainer">
+                <div class="welcome-message">
+                    <i class="fas fa-lock-shield"></i>
+                    <h3>Secure Messaging Active</h3>
+                    <p>Your messages are encrypted with AES-256 before transmission</p>
+                    <p class="small">Only ciphertext travels through the network</p>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="input-container">
+                    <button id="attachBtn" class="input-action-btn" disabled>
+                        <i class="fas fa-paperclip"></i>
+                    </button>
+                    <input 
+                        type="text" 
+                        id="messageInput" 
+                        placeholder="Type a secure message..."
+                        maxlength="500"
+                        autocomplete="off"
+                    >
+                    <button id="sendBtn" class="send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Send</span>
+                    </button>
+                </div>
+                <div class="input-footer">
+                    <span><i class="fas fa-lock"></i> End-to-end encrypted</span>
+                    <span id="charCount">0/500</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Security Status Panel -->
+        <div class="security-panel">
+            <div class="panel-header">
+                <i class="fas fa-chart-line"></i>
+                <h3>Security Monitor</h3>
+                <span class="live-badge">LIVE</span>
+            </div>
+            <div class="panel-content">
+                <div class="status-indicator">
+                    <div class="status-dot green"></div>
+                    <span>Backend Connection: </span>
+                    <strong id="backendStatus">Checking...</strong>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-label">Messages Sent</span>
+                        <span class="stat-value" id="msgCount">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Encrypted</span>
+                        <span class="stat-value" id="encryptedCount">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Message sent securely!</span>
+    </div>
+
+    <!-- Modal for viewing cryptographic key -->
+    <div id="keyModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-key"></i> Encryption Key Details</h3>
+                <span class="close-modal" id="closeModal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>This message was encrypted on the sender side using <strong>AES-256-CBC</strong>. Below are the cryptographic parameters used for the selection:</p>
+                <div class="param-group">
+                    <label>AES-256 Secret Key (Hex)</label>
+                    <div class="code-container">
+                        <code id="modalKey">Fetching key...</code>
+                        <button class="copy-btn" id="copyKeyBtn" title="Copy Key"><i class="fas fa-copy"></i></button>
+                    </div>
+                </div>
+                <div class="param-group">
+                    <label>Initialization Vector (IV)</label>
+                    <div class="code-container">
+                        <code id="modalIV">Fetching IV...</code>
+                        <button class="copy-btn" id="copyIVBtn" title="Copy IV"><i class="fas fa-copy"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

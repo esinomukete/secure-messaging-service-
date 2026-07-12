@@ -1,0 +1,9 @@
+=== SECURITY AUDIT LOG ===
+Started: 2026-06-20 14:47:20
+========================
+
+2026-06-20 14:47:20 | === SYSTEM INITIALIZATION ===
+2026-06-20 14:47:21 | [INFO] TCP server on port 9090
+2026-06-20 14:47:21 | ----------------------------------------------------------------------
+2026-06-20 14:47:21 | [INFO] Working directory: C:\Users\Administrator\Desktop\SecureMessagingSystem
+2026-06-20 14:47:21 | [INFO] HTTP server on port 8082

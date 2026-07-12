@@ -1,0 +1,20 @@
+=== SECURITY AUDIT LOG ===
+Started: 2026-06-10 13:59:28
+========================
+
+2026-06-10 13:59:28 | === SYSTEM INITIALIZATION ===
+2026-06-10 13:59:28 | [INFO] TCP server on port 9090
+2026-06-10 13:59:28 | ----------------------------------------------------------------------
+2026-06-10 13:59:28 | [INFO] Working directory: C:\Users\Administrator\Desktop\SecureMessagingSystem
+2026-06-10 13:59:28 | [INFO] HTTP server on port 8082
+2026-06-10 14:05:44 | [INFO] Served: frontend/receiver/index.html (5808 bytes)
+2026-06-10 14:05:44 | [INFO] Served: frontend/receiver/style.css (9002 bytes)
+2026-06-10 14:05:44 | [INFO] Served: frontend/receiver/script.js (7233 bytes)
+2026-06-10 14:07:42 | [INFO] Received 142 bytes
+2026-06-10 14:07:42 | === 📨 SECURE MESSAGE RECEIVED #1 ===
+2026-06-10 14:07:42 | [SECURITY] INIT | OpenSSL initialized for decryption
+2026-06-10 14:07:42 | [SECURITY] DECRYPT_SUCCESS | Ciphertext: 32 bytes → Plaintext: 19 bytes (Time: 12 ms)
+2026-06-10 14:07:42 | === 🔓 AES-256 DECRYPTION MONITOR ===
+2026-06-10 14:07:42 | ----------------------------------------------------------------------
+2026-06-10 14:07:42 | [INFO] Stored message ID 1 for frontend
+2026-06-10 14:07:42 | [SECURITY] MESSAGE_STORED | ID=1 Size=19 bytes

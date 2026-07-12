@@ -1,0 +1,34 @@
+=== SECURITY AUDIT LOG ===
+Started: 2026-06-20 15:15:02
+========================
+
+2026-06-20 15:15:02 | === SYSTEM INITIALIZATION ===
+2026-06-20 15:15:02 | [INFO] TCP server on port 9090
+2026-06-20 15:15:02 | ----------------------------------------------------------------------
+2026-06-20 15:15:02 | [INFO] Working directory: C:\Users\Administrator\Desktop\SecureMessagingSystem
+2026-06-20 15:15:02 | [INFO] HTTP server on port 8082
+2026-06-20 15:16:53 | [INFO] Served: frontend/receiver/index.html (6355 bytes)
+2026-06-20 15:16:54 | [INFO] Served: frontend/receiver/style.css (9002 bytes)
+2026-06-20 15:16:54 | [INFO] Served: frontend/receiver/script.js (10585 bytes)
+2026-06-20 15:17:40 | [INFO] Received 142 bytes
+2026-06-20 15:17:40 | === 📨 SECURE MESSAGE RECEIVED #1 ===
+2026-06-20 15:17:40 | [SECURITY] INIT | OpenSSL initialized for decryption
+2026-06-20 15:17:40 | [SECURITY] DECRYPT_SUCCESS | Ciphertext: 32 bytes → Plaintext: 29 bytes (Time: 8 ms)
+2026-06-20 15:17:40 | === 🔓 AES-256 DECRYPTION MONITOR ===
+2026-06-20 15:17:40 | ----------------------------------------------------------------------
+2026-06-20 15:17:40 | [INFO] Stored message ID 1 for frontend
+2026-06-20 15:17:40 | [SECURITY] MESSAGE_STORED | ID=1 Size=29 bytes
+2026-06-20 15:18:07 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-20 15:18:07 | [SECURITY] INIT | OpenSSL initialized successfully
+2026-06-20 15:18:07 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-20 15:18:07 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-20 15:18:07 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 25 bytes → Ciphertext: 32 bytes (Time: 0 ms)
+2026-06-20 15:18:07 | [INFO] Connected to 127.0.0.1:9091
+2026-06-20 15:18:07 | [INFO] Sent 142 bytes
+2026-06-20 15:19:19 | [INFO] Received 122 bytes
+2026-06-20 15:19:19 | === 📨 SECURE MESSAGE RECEIVED #2 ===
+2026-06-20 15:19:19 | [SECURITY] DECRYPT_SUCCESS | Ciphertext: 16 bytes → Plaintext: 14 bytes (Time: 0 ms)
+2026-06-20 15:19:19 | === 🔓 AES-256 DECRYPTION MONITOR ===
+2026-06-20 15:19:19 | ----------------------------------------------------------------------
+2026-06-20 15:19:19 | [INFO] Stored message ID 2 for frontend
+2026-06-20 15:19:19 | [SECURITY] MESSAGE_STORED | ID=2 Size=14 bytes

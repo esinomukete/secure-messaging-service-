@@ -1,0 +1,109 @@
+=== SECURITY AUDIT LOG ===
+Started: 2026-06-20 15:26:22
+========================
+
+2026-06-20 15:26:22 | === SYSTEM INITIALIZATION ===
+2026-06-20 15:26:22 | ----------------------------------------------------------------------
+2026-06-20 15:26:22 | [INFO] TCP server on port 9091
+2026-06-20 15:26:22 | [INFO] Working directory: C:\Users\Administrator\Desktop\SecureMessagingSystem
+=== SECURITY AUDIT LOG ===
+Started: 2026-06-20 15:26:22
+========================
+
+2026-06-20 15:26:22 | === SYSTEM INITIALIZATION ===
+2026-06-20 15:26:22 | [INFO] HTTP server on port 8081
+2026-06-20 15:26:22 | [INFO] TCP server on port 9090
+2026-06-20 15:26:22 | ----------------------------------------------------------------------
+2026-06-20 15:26:22 | [INFO] Working directory: C:\Users\Administrator\Desktop\SecureMessagingSystem
+2026-06-20 15:26:22 | [INFO] HTTP server on port 8082
+2026-06-20 15:27:36 | [INFO] Served: frontend/receiver/index.html (7736 bytes)
+2026-06-20 15:27:36 | [INFO] Served: frontend/sender/index.html (7501 bytes)
+2026-06-20 15:27:36 | [INFO] Served: frontend/receiver/style.css (9046 bytes)
+2026-06-20 15:27:36 | [INFO] Served: frontend/sender/style.css (14634 bytes)
+2026-06-20 15:27:36 | [INFO] Served: frontend/receiver/script.js (12406 bytes)
+2026-06-20 15:27:36 | [INFO] Served: frontend/sender/script.js (11410 bytes)
+2026-06-20 15:28:03 | [DEBUG] Extracted message: Hello My name is Esino Mukete
+2026-06-20 15:28:03 | === 📨 NEW MESSAGE RECEIVED FROM FRONTEND ===
+2026-06-20 15:28:03 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-20 15:28:03 | [SECURITY] INIT | OpenSSL initialized successfully
+2026-06-20 15:28:03 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-20 15:28:03 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-20 15:28:03 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 29 bytes → Ciphertext: 32 bytes (Time: 0 ms)
+2026-06-20 15:28:03 | === 🔐 AES-256 ENCRYPTION MONITOR ===
+2026-06-20 15:28:03 | ----------------------------------------------------------------------
+2026-06-20 15:28:03 | [INFO] Connected to 127.0.0.1:9090
+2026-06-20 15:28:03 | [INFO] Sent 142 bytes
+2026-06-20 15:28:03 | [INFO] Received 142 bytes
+2026-06-20 15:28:03 | === 📨 SECURE MESSAGE RECEIVED #1 ===
+2026-06-20 15:28:03 | [SECURITY] INIT | OpenSSL initialized for decryption
+2026-06-20 15:28:03 | [SECURITY] DECRYPT_SUCCESS | Ciphertext: 32 bytes → Plaintext: 29 bytes (Time: 11 ms)
+2026-06-20 15:28:03 | === 🔓 AES-256 DECRYPTION MONITOR ===
+2026-06-20 15:28:03 | ----------------------------------------------------------------------
+2026-06-20 15:28:03 | [INFO] Stored message ID 1 for frontend
+2026-06-20 15:28:03 | [SECURITY] MESSAGE_STORED | ID=1 Size=29 bytes
+2026-06-20 15:28:41 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-20 15:28:41 | [SECURITY] INIT | OpenSSL initialized successfully
+2026-06-20 15:28:41 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-20 15:28:41 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-20 15:28:41 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 25 bytes → Ciphertext: 32 bytes (Time: 0 ms)
+2026-06-20 15:28:41 | [INFO] Connected to 127.0.0.1:9091
+2026-06-20 15:28:41 | [INFO] Received 142 bytes
+2026-06-20 15:28:41 | [INFO] Sent 142 bytes
+2026-06-20 15:28:41 | [SECURITY] INIT | OpenSSL initialized for decryption
+2026-06-20 15:28:41 | [SECURITY] DECRYPT_SUCCESS | Ciphertext: 32 bytes → Plaintext: 25 bytes (Time: 0 ms)
+2026-06-20 15:28:41 | [INFO] Stored message ID 1 for frontend
+2026-06-20 15:28:41 | [SECURITY] MESSAGE_STORED | ID=1 Size=25 bytes
+2026-06-20 15:31:30 | [DEBUG] Extracted message: Hello my name is Esino Mukete
+2026-06-20 15:31:30 | === 📨 NEW MESSAGE RECEIVED FROM FRONTEND ===
+2026-06-20 15:31:30 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-20 15:31:30 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-20 15:31:30 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-20 15:31:30 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 29 bytes → Ciphertext: 32 bytes (Time: 0 ms)
+2026-06-20 15:31:30 | === 🔐 AES-256 ENCRYPTION MONITOR ===
+2026-06-20 15:31:30 | ----------------------------------------------------------------------
+2026-06-20 15:31:30 | [INFO] Connected to 127.0.0.1:9090
+2026-06-20 15:31:30 | [INFO] Received 142 bytes
+2026-06-20 15:31:30 | [INFO] Sent 142 bytes
+2026-06-20 15:31:30 | === 📨 SECURE MESSAGE RECEIVED #2 ===
+2026-06-20 15:31:30 | [SECURITY] DECRYPT_SUCCESS | Ciphertext: 32 bytes → Plaintext: 29 bytes (Time: 0 ms)
+2026-06-20 15:31:30 | === 🔓 AES-256 DECRYPTION MONITOR ===
+2026-06-20 15:31:30 | ----------------------------------------------------------------------
+2026-06-20 15:31:30 | [INFO] Stored message ID 2 for frontend
+2026-06-20 15:31:30 | [SECURITY] MESSAGE_STORED | ID=2 Size=29 bytes
+2026-06-20 15:31:35 | [DEBUG] Extracted message: How are you
+2026-06-20 15:31:35 | === 📨 NEW MESSAGE RECEIVED FROM FRONTEND ===
+2026-06-20 15:31:35 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-20 15:31:35 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-20 15:31:35 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-20 15:31:35 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 11 bytes → Ciphertext: 16 bytes (Time: 0 ms)
+2026-06-20 15:31:35 | === 🔐 AES-256 ENCRYPTION MONITOR ===
+2026-06-20 15:31:35 | ----------------------------------------------------------------------
+2026-06-20 15:31:35 | [INFO] Connected to 127.0.0.1:9090
+2026-06-20 15:31:35 | [INFO] Sent 122 bytes
+es
+2026-06-20 15:31:35 | === 📨 SECURE MESSAGE RECEIVED #3 ===
+2026-06-20 15:31:35 | [SECURITY] DECRYPT_SUCCESS | Ciphertext: 16 bytes → Plaintext: 11 bytes (Time: 0 ms)
+2026-06-20 15:31:35 | === 🔓 AES-256 DECRYPTION MONITOR ===
+2026-06-20 15:31:35 | ----------------------------------------------------------------------
+2026-06-20 15:31:35 | [INFO] Stored message ID 3 for frontend
+2026-06-20 15:31:35 | [SECURITY] MESSAGE_STORED | ID=3 Size=11 bytes
+2026-06-20 15:32:01 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-20 15:32:01 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-20 15:32:01 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-20 15:32:01 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 25 bytes → Ciphertext: 32 bytes (Time: 0 ms)
+2026-06-20 15:32:01 | [INFO] Connected to 127.0.0.1:9091
+2026-06-20 15:32:01 | [INFO] Sent 142 bytes
+2026-06-20 15:32:01 | [INFO] Received 142 bytes
+2026-06-20 15:32:01 | [SECURITY] DECRYPT_SUCCESS | Ciphertext: 32 bytes → Plaintext: 25 bytes (Time: 0 ms)
+2026-06-20 15:32:01 | [INFO] Stored message ID 2 for frontend
+2026-06-20 15:32:01 | [SECURITY] MESSAGE_STORED | ID=2 Size=25 bytes
+2026-06-20 15:32:23 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-20 15:32:23 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-20 15:32:23 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-20 15:32:23 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 17 bytes → Ciphertext: 32 bytes (Time: 0 ms)
+2026-06-20 15:32:23 | [INFO] Connected to 127.0.0.1:9091
+2026-06-20 15:32:23 | [INFO] Received 142 bytes
+2026-06-20 15:32:23 | [INFO] Sent 142 bytes
+2026-06-20 15:32:23 | [SECURITY] DECRYPT_SUCCESS | Ciphertext: 32 bytes → Plaintext: 17 bytes (Time: 0 ms)
+2026-06-20 15:32:24 | [INFO] Stored message ID 3 for frontend
+2026-06-20 15:32:24 | [SECURITY] MESSAGE_STORED | ID=3 Size=17 bytes

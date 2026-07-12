@@ -1,0 +1,86 @@
+=== SECURITY AUDIT LOG ===
+Started: 2026-06-10 14:20:14
+========================
+
+2026-06-10 14:20:14 | === SYSTEM INITIALIZATION ===
+2026-06-10 14:20:14 | ----------------------------------------------------------------------
+2026-06-10 14:20:14 | [INFO] Working directory: C:\Users\Administrator\Desktop\SecureMessagingSystem
+2026-06-10 14:20:14 | [INFO] HTTP server on port 8081
+2026-06-10 14:20:39 | [INFO] Served: frontend/sender/index.html (7501 bytes)
+2026-06-10 14:20:39 | [INFO] Served: frontend/sender/style.css (14634 bytes)
+2026-06-10 14:20:39 | [INFO] Served: frontend/sender/script.js (9000 bytes)
+2026-06-10 14:21:57 | [DEBUG] Extracted message: This is a rigorous end-to-end test.
+2026-06-10 14:21:57 | === 📨 NEW MESSAGE RECEIVED FROM FRONTEND ===
+2026-06-10 14:21:57 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-10 14:21:57 | [SECURITY] INIT | OpenSSL initialized successfully
+2026-06-10 14:21:57 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-10 14:21:57 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-10 14:21:57 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 35 bytes → Ciphertext: 48 bytes (Time: 0 ms)
+2026-06-10 14:21:57 | === 🔐 AES-256 ENCRYPTION MONITOR ===
+2026-06-10 14:21:57 | ----------------------------------------------------------------------
+2026-06-10 14:21:57 | [INFO] Connected to 127.0.0.1:9090
+2026-06-10 14:21:57 | [INFO] Sent 162 bytes
+2026-06-10 14:25:03 | [DEBUG] Extracted message: Good morning
+2026-06-10 14:25:03 | === 📨 NEW MESSAGE RECEIVED FROM FRONTEND ===
+2026-06-10 14:25:03 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-10 14:25:03 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-10 14:25:03 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-10 14:25:03 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 12 bytes → Ciphertext: 16 bytes (Time: 0 ms)
+2026-06-10 14:25:03 | === 🔐 AES-256 ENCRYPTION MONITOR ===
+2026-06-10 14:25:03 | ----------------------------------------------------------------------
+2026-06-10 14:25:05 | [DEBUG] Extracted message: Good morning
+2026-06-10 14:25:05 | === 📨 NEW MESSAGE RECEIVED FROM FRONTEND ===
+2026-06-10 14:25:05 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-10 14:25:05 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-10 14:25:05 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-10 14:25:05 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 12 bytes → Ciphertext: 16 bytes (Time: 0 ms)
+2026-06-10 14:25:05 | === 🔐 AES-256 ENCRYPTION MONITOR ===
+2026-06-10 14:25:05 | ----------------------------------------------------------------------
+2026-06-10 14:25:06 | [DEBUG] Extracted message: Good morning
+2026-06-10 14:25:06 | === 📨 NEW MESSAGE RECEIVED FROM FRONTEND ===
+2026-06-10 14:25:06 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-10 14:25:06 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-10 14:25:06 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-10 14:25:06 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 12 bytes → Ciphertext: 16 bytes (Time: 0 ms)
+2026-06-10 14:25:06 | === 🔐 AES-256 ENCRYPTION MONITOR ===
+2026-06-10 14:25:06 | ----------------------------------------------------------------------
+2026-06-10 14:25:06 | [DEBUG] Extracted message: Good morning
+2026-06-10 14:25:06 | === 📨 NEW MESSAGE RECEIVED FROM FRONTEND ===
+2026-06-10 14:25:06 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-10 14:25:06 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-10 14:25:06 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-10 14:25:06 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 12 bytes → Ciphertext: 16 bytes (Time: 0 ms)
+2026-06-10 14:25:06 | === 🔐 AES-256 ENCRYPTION MONITOR ===
+2026-06-10 14:25:06 | ----------------------------------------------------------------------
+2026-06-10 14:25:06 | [DEBUG] Extracted message: Good morning
+2026-06-10 14:25:06 | === 📨 NEW MESSAGE RECEIVED FROM FRONTEND ===
+2026-06-10 14:25:06 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-10 14:25:06 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-10 14:25:06 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-10 14:25:06 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 12 bytes → Ciphertext: 16 bytes (Time: 0 ms)
+2026-06-10 14:25:06 | === 🔐 AES-256 ENCRYPTION MONITOR ===
+2026-06-10 14:25:06 | ----------------------------------------------------------------------
+2026-06-10 14:25:07 | [DEBUG] Extracted message: Good morning
+2026-06-10 14:25:07 | === 📨 NEW MESSAGE RECEIVED FROM FRONTEND ===
+2026-06-10 14:25:07 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-10 14:25:07 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-10 14:25:07 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-10 14:25:07 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 12 bytes → Ciphertext: 16 bytes (Time: 0 ms)
+2026-06-10 14:25:07 | === 🔐 AES-256 ENCRYPTION MONITOR ===
+2026-06-10 14:25:07 | ----------------------------------------------------------------------
+2026-06-10 14:27:05 | [DEBUG] Extracted message: Good morning
+2026-06-10 14:27:05 | === 📨 NEW MESSAGE RECEIVED FROM FRONTEND ===
+2026-06-10 14:27:05 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-10 14:27:05 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-10 14:27:05 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-10 14:27:05 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 12 bytes → Ciphertext: 16 bytes (Time: 0 ms)
+2026-06-10 14:27:05 | === 🔐 AES-256 ENCRYPTION MONITOR ===
+2026-06-10 14:27:05 | ----------------------------------------------------------------------
+2026-06-10 14:27:10 | [DEBUG] Extracted message: Good morning
+2026-06-10 14:27:10 | === 📨 NEW MESSAGE RECEIVED FROM FRONTEND ===
+2026-06-10 14:27:10 | [SECURITY] ENCRYPT_START | Processing new message
+2026-06-10 14:27:10 | [SECURITY] KEY_GENERATED | AES-256 key created (length: 32 bytes)
+2026-06-10 14:27:10 | [SECURITY] IV_GENERATED | Initialization vector created
+2026-06-10 14:27:10 | [SECURITY] ENCRYPT_SUCCESS | Plaintext: 12 bytes → Ciphertext: 16 bytes (Time: 0 ms)
+2026-06-10 14:27:10 | === 🔐 AES-256 ENCRYPTION MONITOR ===
+2026-06-10 14:27:10 | ----------------------------------------------------------------------
